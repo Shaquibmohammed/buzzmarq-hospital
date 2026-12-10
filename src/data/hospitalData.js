@@ -1,19 +1,19 @@
 export const hospital = {
-  name: 'Buzzmarq Hospital', short: 'BUZZMARQ',
+  name: 'Buzzmarq Hospital', short: 'CareNest',
   tagline: 'Multi-Specialty Care',
-  emergency: '+91 6207283117', reception: '+91 6207283117', whatsapp: '919876543210',
-  opdSummary: 'OPD Mon–Sat, 9 AM – 8 PM', location: 'Hospital Road, Gopalganj ',
-  address: '2nd Floor, CareNest Tower, Hospital Road, Gopalganj , Bihar 800001',
+  emergency: '+91 6207283117', reception: '+91 6207283117', whatsapp: '916207283117',
+  opdSummary: 'OPD Mon–Sat, 9 AM – 8 PM', location: 'Boring Road, Patna',
+  address: '2nd Floor, CareNest Tower, Boring Road, Patna, Bihar 800001',
   landmark: 'Opposite City Centre Mall, near Boring Road crossing',
   hours: [['Monday – Saturday (Morning OPD)', '9:00 AM – 1:00 PM'], ['Monday – Saturday (Evening OPD)', '5:00 PM – 8:00 PM'], ['Sunday', 'Emergency only'], ['Emergency & Pharmacy', 'Open 24 × 7']],
   mapSrc: 'https://www.google.com/maps?q=Boring+Road+Patna&output=embed',
 }
-export const navLinks = [['Home', '#home'], ['Doctors', '#doctors'], ['Specialties', '#specialties'], ['Facilities', '#facilities'], ['Patient Reviews', '#reviews'], ['Contact', '#contact']]
+export const navLinks = [['Home', '#home'], ['Doctors', '#doctors'], ['Specialties', '#specialties'], ['Facilities', '#facilities'], ['Gallery', '#gallery'], ['Patient Reviews', '#reviews'], ['Contact', '#contact']]
 export const trustBadges = ['NABH standard hygiene', '15+ years combined experience', 'Same-day appointments', 'Cashless insurance support']
 export const doctors = [
-  { id: 'sharma', name: 'Dr. Raghib Hasan', last: 'Hasan', role: 'Chief Physician & Gasterology', quals: 'MBBS, MD (General Medicine)', reg: 'BMC/12345', exp: 22, tags: ['Diabetes', 'Thyroid', 'Hypertension', 'Fever & Infections'], days: 'Mon – Sat', timings: '9 AM – 1 PM & 5 PM – 7 PM', photo: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80' },
-  { id: 'verma', name: 'Dr. Neha Perween', last: 'Perween', role: 'Kids specialist', quals: 'MBBS, MS (Orthopaedics)', reg: 'BMC/23456', exp: 18, tags: ['Joint Replacement', 'Fractures', 'Sports Injury', 'Spine Pain'], days: 'Mon, Wed, Fri, Sat', timings: '10 AM – 1 PM & 5 PM – 8 PM', photo: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80' },
-  { id: 'singh', name: 'Dr. Meera Singh', last: 'Singh', role: 'Consultant Gynecologist ', quals: 'MBBS, MS (Obs & Gynae)', reg: 'BMC/34567', exp: 16, tags: ['Antenatal Care', 'Normal & C-Section Delivery', 'PCOS', 'Infertility'], days: 'Mon – Sat', timings: '9 AM – 1 PM & 4 PM – 7 PM', photo: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80' },
+  { id: 'hasan', name: 'Dr. Raghib hasan', last: 'hasan', role: 'Chief Physician & Diabetologist', quals: 'MBBS, MD (General Medicine)', reg: 'BMC/12345', exp: 22, tags: ['Diabetes', 'Thyroid', 'Hypertension', 'Fever & Infections'], days: 'Mon – Sat', timings: '9 AM – 1 PM & 5 PM – 7 PM', photo: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=600&q=80' },
+  { id: 'verma', name: 'Dr. Rakesh Verma', last: 'Verma', role: 'Senior Orthopedic & Joint Surgeon', quals: 'MBBS, MS (Orthopaedics)', reg: 'BMC/23456', exp: 18, tags: ['Joint Replacement', 'Fractures', 'Sports Injury', 'Spine Pain'], days: 'Mon, Wed, Fri, Sat', timings: '10 AM – 1 PM & 5 PM – 8 PM', photo: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?auto=format&fit=crop&w=600&q=80' },
+  { id: 'perween', name: 'Dr. Neha Perween', last: 'Perween', role: 'Consultant Gynecologist & Obstetrician', quals: 'MBBS, MS (Obs & Gynae)', reg: 'BMC/34567', exp: 16, tags: ['Antenatal Care', 'Normal & C-Section Delivery', 'PCOS', 'Infertility'], days: 'Mon – Sat', timings: '9 AM – 1 PM & 4 PM – 7 PM', photo: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=600&q=80' },
 ]
 export const specialties = [
   { title: 'General Medicine & Diabetes', icon: 'Stethoscope', cat: 'Medical', desc: 'Long-term care for chronic conditions and everyday illness.', procedures: ['Diabetes management', 'Thyroid evaluation', 'BP monitoring', 'Fever & infection care'] },
@@ -34,9 +34,9 @@ export const facilities = [
 ]
 export const insurers = ['Star Health', 'HDFC ERGO', 'ICICI Lombard', 'Niva Bupa', 'Care Health', 'Medi Assist', 'Paramount TPA']
 export const testimonials = [
-  { name: 'Sunita Devi', tag: 'Dr. Singh · Maternity', text: 'Dr. Singh stayed with us through the entire delivery. No rushing, no confusion about the bill.' },
+  { name: 'Sunita Devi', tag: 'Dr. perween · Maternity', text: 'Dr. Singh stayed with us through the entire delivery. No rushing, no confusion about the bill.' },
   { name: 'Ramesh Kumar', tag: 'Dr. Verma · Orthopedics', text: 'I was walking with support the day after my knee surgery. The physio plan was clear and realistic.' },
-  { name: 'Afsana Parveen', tag: 'Dr. Sharma · Diabetes', text: 'My sugar levels are finally steady. The doctor explains every report instead of just handing a prescription.' },
+  { name: 'Afsana Parveen', tag: 'Dr. hasan · Diabetes', text: 'My sugar levels are finally steady. The doctor explains every report instead of just handing a prescription.' },
   { name: 'Vikash Anand', tag: 'Daycare Procedure', text: 'Minor surgery in the morning, home by evening. Cashless approval took under an hour.' },
 ]
 export const faqs = [
@@ -44,4 +44,14 @@ export const faqs = [
   ['How do emergency admissions work?', 'Call the 24/7 helpline or come straight to the emergency desk. We stabilise first; paperwork follows.'],
   ['How do I receive lab reports?', 'Reports are sent to your WhatsApp and phone number, and printed copies stay available at reception.'],
   ['Which payment and insurance modes do you accept?', 'Cash, UPI, cards and cashless claims with major TPAs. Ayushman Bharat and CGHS beneficiaries can ask reception for eligibility.'],
+]
+export const gallery = [
+  { src: 'https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?auto=format&fit=crop&w=900&q=80', alt: 'Bright reception and corridor', caption: 'Reception and waiting area' },
+  { src: 'https://images.unsplash.com/photo-1538108149393-fbbd81895907?auto=format&fit=crop&w=900&q=80', alt: 'Hospital building exterior', caption: 'Hospital building' },
+  { src: 'https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=900&q=80', alt: 'Hospital patient ward', caption: 'Private and semi-private wards' },
+  { src: 'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=900&q=80', alt: 'Doctor reviewing an X-ray', caption: 'Digital X-Ray review' },
+  { src: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=900&q=80', alt: 'Pathology laboratory', caption: 'Automated pathology lab' },
+  { src: 'https://images.unsplash.com/photo-1551601651-2a8555f1a136?auto=format&fit=crop&w=900&q=80', alt: 'Doctor consulting a patient', caption: 'OPD consultation' },
+  { src: 'https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?auto=format&fit=crop&w=900&q=80', alt: 'Hospital bed in a clean room', caption: 'Recovery room' },
+  { src: 'https://images.unsplash.com/photo-1530497610245-94d3c16cda28?auto=format&fit=crop&w=900&q=80', alt: 'Medical equipment in a treatment room', caption: 'Minor OT and treatment room' },
 ]

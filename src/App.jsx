@@ -7,6 +7,7 @@ import DoctorsSection from './components/DoctorsSection'
 import Specialties from './components/Specialties'
 import BookingSection from './components/BookingSection'
 import Facilities from './components/Facilities'
+import Gallery from './components/Gallery'
 import Testimonials from './components/Testimonials'
 import FAQ from './components/FAQ'
 import Footer from './components/Footer'
@@ -24,6 +25,7 @@ export default function App() {
         <Specialties />
         <BookingSection />
         <Facilities />
+        <Gallery />
         <Testimonials />
         <FAQ />
       </main>

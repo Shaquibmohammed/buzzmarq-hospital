@@ -5,6 +5,8 @@ import { doctors, hospital } from '../data/hospitalData'
 const today = () => new Date().toISOString().split('T')[0]
 const field = 'w-full rounded-xl border border-slate-300 px-4 py-3 text-sm focus:border-brand focus:ring-2 focus:ring-brand/20 outline-none'
 
+const L = ({ id, label, error, children }) => <div><label htmlFor={id} className="block text-sm font-semibold mb-1.5">{label}</label>{children}{error && <p role="alert" className="mt-1 text-xs text-alert">{error}</p>}</div>
+
 export function BookingForm({ doctorId = 'any' }) {
   const [f, setF] = useState({ name: '', phone: '', doctor: doctorId, date: '', slot: 'Morning OPD', type: 'In-Clinic Consultation', symptoms: '' })
   const [err, setErr] = useState({})
@@ -41,7 +43,6 @@ export function BookingForm({ doctorId = 'any' }) {
     )
   }
 
-  const L = ({ id, label, error, children }) => <div><label htmlFor={id} className="block text-sm font-semibold mb-1.5">{label}</label>{children}{error && <p role="alert" className="mt-1 text-xs text-alert">{error}</p>}</div>
   return (
     <form onSubmit={submit} noValidate className="grid sm:grid-cols-2 gap-4">
       <L id="bk-name" label="Patient name" error={err.name}><input id="bk-name" className={field} value={f.name} onChange={set('name')} autoComplete="name" aria-invalid={!!err.name} /></L>
